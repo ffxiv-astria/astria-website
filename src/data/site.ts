@@ -352,7 +352,25 @@ export const guides = [
   },
 ];
 
+export const latestAppleUpdate = {
+  id: "ios-1-2-0",
+  kind: "Apple App",
+  version: "1.2.0",
+  date: "2026-12-02",
+  title: "狩猎车时刻表上线，新增历代武器强化",
+  summary: "iPhone、iPad 和 Mac 现可查看国服狩猎车时刻表，为常坐的车设提醒，并规划历代武器的强化进度。",
+  highlights: ["狩猎车时刻表", "历代武器强化", "宏方案库重做"] as const,
+  changes: [
+    "在工作台查看国服车次、路线、招募实况和发车预测。在「我的车站」查看已跟车次和换大区提示。",
+    "按职业记录历代武器强化进度和目标，查看下一步、所需材料和囤货。",
+    "宏方案库重新设计，搜索和筛选更方便，宏块支持单独复制。",
+    "调整首页、工作台和配装列表的布局。从列表打开帖子、招募和配装详情时，会先显示已有摘要。",
+    "石之家帖子支持播放哔哩哔哩视频，优化多级列表和折叠内容，修复跨月连续签到显示问题。",
+  ],
+};
+
 export const updates = [
+  latestAppleUpdate,
   {
     id: "ios-1-1-0",
     kind: "Apple App",

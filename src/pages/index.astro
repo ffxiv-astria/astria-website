@@ -4,7 +4,7 @@ import Layout from "../layouts/Layout.astro";
 import Polaroid from "../components/starbook/Polaroid.astro";
 import StarbookHeader from "../components/starbook/StarbookHeader.astro";
 import StarbookFooter from "../components/starbook/StarbookFooter.astro";
-import { site } from "../data/site";
+import { latestAppleUpdate, site } from "../data/site";
 import { starbookTasks, starbookExtras, starbookSky } from "../data/starbook";
 import { pageStructuredData, socialImage } from "../lib/seo";
 import ipadGearing from "../assets/screenshots/apple/ipad-gearing.png";
@@ -14,6 +14,7 @@ const title = "Astria天穹 — FF14 国服资料查询、市场行情与日常�
 const description =
   "为最终幻想14国服玩家准备的资料、市场行情、采集时钟、天气、配装和玩家社区。下载天穹 App，或在微信搜索 FF14检索工具小程序。";
 const sky = starbookSky();
+const [firstHighlight, secondHighlight, lastHighlight] = latestAppleUpdate.highlights;
 ---
 
 <Layout
@@ -40,9 +41,9 @@ const sky = starbookSky();
       <StarbookHeader home />
       <div class="sb-hero sb-wrap" id="starbook-content" tabindex="-1">
         <div class="sb-hero-copy">
-          <a class="sb-release" href="/updates/">
-            1.1.0 新到：萌新招待 · 陆行鸟礼物站 ·{" "}
-            <span class="sb-release-last">水晶冲突排行榜 →</span>
+          <a class="sb-release" href={`/updates/#${latestAppleUpdate.id}`}>
+            {latestAppleUpdate.version} 新到：{firstHighlight} · {secondHighlight} ·{" "}
+            <span class="sb-release-last">{lastHighlight} →</span>
           </a>
           <h1>
             冒险者的

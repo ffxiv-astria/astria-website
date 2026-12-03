@@ -1,7 +1,7 @@
 ---
 import QRCode from "qrcode";
 import StarbookLayout from "../../layouts/StarbookLayout.astro";
-import { site } from "../../data/site";
+import { latestAppleUpdate, site } from "../../data/site";
 const appStoreQR = await QRCode.toDataURL(site.appStoreURL, {
   width: 220,
   margin: 1,
@@ -85,7 +85,8 @@ const appStoreQR = await QRCode.toDataURL(site.appStoreURL, {
         <div>
           <dt>正式版本</dt>
           <dd>
-            1.1.0 <a href="/updates/#ios-1-1-0">查看更新 →</a>
+            {latestAppleUpdate.version}
+            <a href={`/updates/#${latestAppleUpdate.id}`}>查看更新 →</a>
           </dd>
         </div>
       </dl>
