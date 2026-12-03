@@ -9,7 +9,7 @@ export function canonicalURL(path: string) {
 }
 
 export function isPrivateShell(path: string) {
-  return /^\/(?:s|pc|bind|recap|travel-annual-recap)(?:\/|$)/.test(path);
+  return /^\/(?:s|pc|bind)(?:\/|$)/.test(path);
 }
 
 export function pageStructuredData(path: string, title: string, description: string) {
