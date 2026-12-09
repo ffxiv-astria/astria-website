@@ -10,6 +10,10 @@
           {
             "/": "/s/*",
             "comment": "分享短链，见 astria-backend/docs/share/share-and-return-design.md"
+          },
+          {
+            "/": "/qq_conn/1906644716/*",
+            "comment": "QQ 互联登录/分享回调（QQ SDK Universal Link），APPID 1906644716"
           }
         ]
       }
