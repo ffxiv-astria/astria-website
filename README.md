@@ -55,9 +55,9 @@ Node.js 要求：
 | `/travel-annual-recap` | 历史兼容入口，跳转到 `/recap/travel` |
 | `/s/<code>` | 分享短链承接页（静态壳，nginx 把 `/s/*` 回落到 `/s/index.html`；本地预览用 `/s/?c=<code>`） |
 | `/pc/<code>` | 玩家挑战独立预览壳；本地预览用 `/pc/?c=<code>`，正式路由配置见下方说明 |
-| `/.well-known/apple-app-site-association` | Apple Universal Links 声明 `/s/*`（分享短链）与 `/qq_conn/1906644716/*`（QQ 互联回调）；需以 `application/json` 返回，部署与设备验证另行执行 |
+| `/.well-known/apple-app-site-association` | Apple Universal Links 声明 `/s/*`（分享短链）与 `/qq_conn/1906644716/*`（QQ 互联回调，测试包优先匹配带 `top.cxmeow.astria.testing/` 的专属路径，正式包保留通配路径）；需以 `application/json` 返回，部署与设备验证另行执行 |
 
-玩家挑战分享（2026-10-22）：已实现 `/pc/` 静态预览壳，复用原短码解析服务，接受普通挑战及同题码两个目标，不重定向回 `/s/`。Android 设备只走网页预览与微信／QQ 小程序引导；Apple 浏览器提供经过白名单校验的 App 打开动作，保留小程序回退。网页不答题、不读取个人作答记录。AASA 本地声明已加入 `/pc/*`，nginx 及服务端 landing 配置、旧版 Apple App 和小程序实际落点仍需部署后验收，详见[路由与验收说明](docs/player-challenges-routing.md)及[产品设计](../astria-backend/docs/player-challenges/product-design.md)。
+玩家挑战分享（2026-10-22）：已实现 `/pc/` 静态预览壳，复用原短码解析服务，接受普通挑战及同题码两个目标，不重定向回 `/s/`。Android 设备只走网页预览与微信／QQ 小程序引导；Apple 浏览器提供经过白名单校验的 App 打开动作，保留小程序回退。网页不答题、不读取个人作答记录。AASA 暂不接管 `/pc/*`，以保留旧版客户端的网页回退，nginx 及服务端 landing 配置、旧版 Apple App 和小程序实际落点仍需部署后验收，详见[路由与验收说明](docs/player-challenges-routing.md)及[产品设计](../astria-backend/docs/player-challenges/product-design.md)。
 
 玩家挑战标签筛选已确认纳入首发（产品设计 D150～D155），服务端已实现，客户端接入待完成：从筛选局生成的成绩海报及成绩分享图必须保留“已筛选”和实际题量，不能因题量未减少而省略；普通挑战海报不附个人局标记。分享仍回挑战详情，接收者的普通新局默认全选、不继承分享者筛选，官网预览不公开其整局记录或排除范围，不承担正式筛选及作答流程。
 

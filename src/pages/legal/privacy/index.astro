@@ -3,7 +3,7 @@ import SiteHeader from '../../../components/SiteHeader.astro';
 import Layout from '../../../layouts/Layout.astro';
 
 const effectiveDate = '2026年7月22日';
-const updatedDate = '2026年10月5日';
+const updatedDate = '2026年12月18日';
 
 const sections = [
 	{ id: 'scope', label: '适用范围与运营者' },
@@ -94,7 +94,7 @@ const sections = [
 						作为个人信息保护与用户支持联系渠道。
 					</p>
 					<p>
-						部分功能会连接 Apple、Google、盛趣游戏、叨鱼、水晶通讯录或社区游戏数据服务。
+						部分功能会连接 Apple、腾讯、Google、盛趣游戏、叨鱼、水晶通讯录或社区游戏数据服务。
 						这些第三方独立提供的产品与页面受其各自的服务条款和隐私政策约束，本政策仅说明 Astria
 						一侧的处理活动。
 					</p>
@@ -336,6 +336,15 @@ const sections = [
 
 						<article>
 							<div>
+								<strong>QQ 互联 SDK（深圳市腾讯计算机系统有限公司）</strong>
+								<a href="https://wiki.connect.qq.com/qq互联sdk隐私保护声明/" target="_blank" rel="noreferrer">隐私保护声明</a>
+							</div>
+							<p>iOS 上首次使用 QQ 互联功能时，经你同意后才初始化 SDK。腾讯可能处理设备型号、网络信息，并在唤起 QQ 时通过剪贴板传递 SDK 数据。拒绝后仍可使用其他登录和分享方式。</p>
+							<p>使用 QQ 登录、绑定、解绑或验证账号归属时，天穹服务器使用授权令牌向腾讯核验应用和用户标识，保存应用内身份标识 OpenID，并在腾讯提供时保存跨应用标识 UnionID。天穹可据此识别关联应用中的同一 QQ，在启用互通后关联唯一匹配的天穹账号。若匹配到多个已有账号，天穹不会自动合并。我们不保存 QQ 授权令牌。选择 QQ 或 QQ 空间分享时，你选定的链接、卡片或图片将交给腾讯处理。打开 QQ 小程序时会传递分享短码。</p>
+						</article>
+
+						<article>
+							<div>
 								<strong>Google Firebase</strong>
 								<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noreferrer">隐私与安全说明</a>
 							</div>
@@ -449,7 +458,7 @@ const sections = [
 					<p>
 						你可以在 App 内使用原生注销入口、访问<a href="/account-deletion/">网页自助注销页面</a>，或向
 						<a href="mailto:chenxmeow@icloud.com?subject=Astria%E5%A4%A9%E7%A9%B9%E8%B4%A6%E5%8F%B7%E6%B3%A8%E9%94%80%E7%94%B3%E8%AF%B7">chenxmeow@icloud.com</a>
-						发送申请。为防止他人冒用，自助流程要求通过已绑定邮箱验证码或一次新的 Apple 授权验证账号归属，但不会要求你发送密码或官方账号令牌。
+						发送申请。为防止他人冒用，自助流程要求通过已绑定邮箱的验证码、Apple 授权或 iOS 上已绑定的 QQ 授权验证账号归属，但不会要求你发送密码或官方账号令牌。
 					</p>
 					<p>
 						自助申请确认后没有冷静期：账号会立即冻结，所有会话与推送端点立即失效，清除任务随即开始且不能撤回。人工隐私请求将在收到后的 15 个工作日内完成核验和处理答复；生产系统中的清除最迟在核验通过后的 30
@@ -457,7 +466,7 @@ const sections = [
 						日的滚动周期内清除，期间不会恢复用于日常业务。
 					</p>
 					<p>
-						私有或未发布内容，以及贴纸、图片、账号资料、会话、收藏和互动记录会删除。已经公开发布的配装、清单、宏和必要的社区层级记录，只保留无法再关联到你的结构化数据；昵称、头像、标题、说明、评论、聊天文本、论坛正文和图片等自由内容会移除，作者统一显示为“已注销用户”。用于登录的邮箱与 Apple 身份关联会释放，之后可以用于注册新账号。
+						私有或未发布内容，以及贴纸、图片、账号资料、会话、收藏和互动记录会删除。已经公开发布的配装、清单、宏和必要的社区层级记录，只保留无法再关联到你的结构化数据；昵称、头像、标题、说明、评论、聊天文本、论坛正文和图片等自由内容会移除，作者统一显示为“已注销用户”。用于登录的邮箱、Apple 与 QQ 身份关联会释放，之后可以用于注册新账号。
 					</p>
 					<p>
 						若账号关联 Apple，我们会在清除时尝试通过 Apple 接口撤销授权。无法确认服务端撤销时，注销仍会继续完成，回执会提示你前往 Apple 账户设置手动移除 Astria。

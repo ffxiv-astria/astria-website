@@ -1,21 +1,14 @@
 {
   "applinks": {
+    "apps": [],
     "details": [
       {
-        "appIDs": [
-          "25WQA93SV4.top.cxmeow.astria",
-          "25WQA93SV4.top.cxmeow.astria.testing"
-        ],
-        "components": [
-          {
-            "/": "/s/*",
-            "comment": "分享短链，见 astria-backend/docs/share/share-and-return-design.md"
-          },
-          {
-            "/": "/qq_conn/1906644716/*",
-            "comment": "QQ 互联登录/分享回调（QQ SDK Universal Link），APPID 1906644716"
-          }
-        ]
+        "appID": "25WQA93SV4.top.cxmeow.astria.testing",
+        "paths": ["/s/*", "/qq_conn/1906644716/top.cxmeow.astria.testing/*"]
+      },
+      {
+        "appID": "25WQA93SV4.top.cxmeow.astria",
+        "paths": ["/s/*", "/qq_conn/1906644716/*"]
       }
     ]
   }
