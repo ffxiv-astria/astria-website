@@ -7,11 +7,16 @@ const appStoreQR = await QRCode.toDataURL(site.appStoreURL, {
   margin: 1,
   color: { dark: "#071014", light: "#ffffff" },
 });
+const androidQR = await QRCode.toDataURL(site.androidDownloadURL, {
+  width: 220,
+  margin: 1,
+  color: { dark: "#071014", light: "#ffffff" },
+});
 ---
 
 <StarbookLayout
   title="天穹 App 下载与微信小程序入口 — FF14 国服工具"
-  description="下载天穹 iPhone、iPad App，或在微信搜索 FF14检索工具小程序。了解系统要求、Mac 兼容信息和 Android 测试状态。"
+  description="下载天穹 iPhone、iPad App 与 Android 测试版，或在微信搜索 FF14检索工具小程序。了解系统要求和 Mac 兼容信息。"
   active="start"
 >
   <section class="page-hero wrap" id="download">
@@ -173,22 +178,34 @@ const appStoreQR = await QRCode.toDataURL(site.appStoreURL, {
   <section class="wrap android-status" id="android">
     <div>
       <span class="pill">Android · 测试版本</span>
-      <h2>Android 也在继续完善。</h2>
+      <h2>Android 也能用天穹。</h2>
       <p>
         支持 Android 8.0 或更高版本，面向手机与平板。
         <br />
-        目前处于测试阶段，官网暂不提供公开下载入口。
+        目前处于测试阶段，部分功能仍在完善。
       </p>
-      <p>现在需要查资料、看行情，可以先使用微信小程序。</p>
+      <p>
+        下载后打开安装包，按系统提示允许浏览器安装应用。在微信里打开本页时，请先选择用浏览器打开。
+      </p>
     </div>
     <div class="android-actions">
-      <a class="button" href="#wechat">
-        使用微信小程序<span aria-hidden="true">↑</span>
+      <a class="button primary" href={site.androidDownloadURL}>
+        下载 Android 测试版<span aria-hidden="true">↓</span>
       </a>
+      <p class="android-version" data-android-version hidden></p>
       <a class="text-link" href="/features/#platforms">
         查看功能与界面<span aria-hidden="true">↗</span>
       </a>
     </div>
+    <figure class="download-qr android-qr">
+      <img
+        src={androidQR}
+        alt="Android 测试版下载链接二维码"
+        width="110"
+        height="110"
+      />
+      <figcaption>用手机浏览器扫码下载</figcaption>
+    </figure>
   </section>
   <section class="section wrap">
     <div class="section-heading">
@@ -234,6 +251,8 @@ const appStoreQR = await QRCode.toDataURL(site.appStoreURL, {
   </section>
 </StarbookLayout>
 <script>
+  import "../../scripts/android-release";
+
   const button = document.querySelector<HTMLButtonElement>("#copy-miniapp");
   const status = document.querySelector<HTMLElement>("#copy-status");
   button?.addEventListener("click", async () => {
@@ -288,6 +307,8 @@ const appStoreQR = await QRCode.toDataURL(site.appStoreURL, {
   .android-status { display:flex; align-items:center; justify-content:space-between; gap:35px; border-block:1px dashed var(--line); padding-block:35px; margin-top:40px; }
   .android-status h2 { font-size:28px; margin:18px 0 14px; }
   .android-status p { font-size:14px; color:var(--muted); margin-bottom:8px; }
+  .android-status>div:first-child { flex:1; }
+  .android-status .android-version { font-size:12px; margin:0; }
   .android-actions { display:flex; flex-direction:column; align-items:center; gap:12px; flex-shrink:0; }
   .start-guides { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:28px; }
   .start-guides>a { padding-top:22px; border-top:1px dashed var(--line-strong); }
@@ -298,6 +319,7 @@ const appStoreQR = await QRCode.toDataURL(site.appStoreURL, {
     .platform-card { padding:28px; }
     .apple-download { flex-wrap:wrap; }
     .download-qr { display:flex; align-items:center; gap:12px; text-align:left; }
+    .android-status .android-qr { display:none; }
     .download-qr img { width:78px; height:78px; }
     .download-qr figcaption { max-width:80px; }
     .requirements>div { grid-template-columns:80px 1fr; }

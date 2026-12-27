@@ -1,8 +1,10 @@
 # 官网首页与图标素材
 
-首页提供 App Store 正式版入口及官方微信小程序码。App Store 地址：
+首页提供 App Store 正式版入口、Android 测试版下载及官方微信小程序码。App Store 地址：
 `https://apps.apple.com/app/id6785364401`。
-不展示 TestFlight 或 Android 侧载下载入口，不宣传玩家挑战。
+Android 下载使用固定链接 `https://astria.cxmeow.cc/download/android`，始终指向最新版本；版本号在打开页面时读取
+该地址下的 `latest.json`，读取失败时只显示下载按钮。发布 Android 新版本不需要重新部署官网。
+不展示 TestFlight 入口，不宣传玩家挑战。
 
 ## App 画面
 
@@ -47,7 +49,7 @@
 
 根据 [Apple 营销指南](https://developer.apple.com/app-store/marketing/guidelines/)，
 Starbook 首页首屏与下载卡各使用一个徽章，高度 50px，四周留白 12.5px。
-两处均指向 App Store 正式版，不引入其他 App 分发渠道。
+两处均指向 App Store 正式版。Android 下载按钮单独展示，不使用 App Store 徽章样式。
 
 ## Starbook 星空手账首页（2026-11-16）
 

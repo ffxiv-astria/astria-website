@@ -659,7 +659,35 @@ body:has(.starbook) {
 .sb-app-entry .sb-store-badge {
   align-self: flex-start;
 }
+.sb-app-entry .sb-android-button {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 50px;
+  margin: 12.5px 0;
+  padding: 0 20px;
+  border-radius: 10px;
+  background: var(--sb-gold);
+  color: var(--sb-void);
+  font-weight: 600;
+}
+.sb-app-entry .sb-android-button:hover {
+  background: #f0d69d;
+}
+.sb-android-version {
+  font-size: 13px;
+  color: var(--sb-muted);
+}
+.sb-app-entry .sb-android-help {
+  align-self: flex-start;
+  font-size: 13px;
+  color: var(--sb-soft);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .sb-wechat-entry {
+  flex-basis: 260px;
   display: flex;
   gap: 16px;
   align-items: center;

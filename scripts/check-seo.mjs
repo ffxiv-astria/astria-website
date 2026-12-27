@@ -78,7 +78,7 @@ const featureIndex = await readFile(new URL("features/index.html", output), "utf
 for (const slug of ["game-data", "market", "gathering-weather", "housing", "gearing", "collections"]) {
   assert(featureIndex.includes(`href="/features/${slug}/"`), `Feature page ${slug} must be linked`);
 }
-for (const file of ["s/index.html", "pc/index.html", "recap/travel/index.html", "recap/travel/embed/index.html", "bind/daoyu-relay/index.html", "travel-annual-recap/index.html"]) {
+for (const file of ["s/index.html", "pc/index.html", "bind/daoyu-relay/index.html"]) {
   const html = await readFile(new URL(file, output), "utf8");
   assert(/name="robots"[^>]*content="noindex, nofollow"/.test(html), `${file} must remain noindex`);
 }

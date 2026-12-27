@@ -8,7 +8,7 @@ Starbook 首页（2026-11-16）使用 `src/data/starbook.ts`、`src/components/s
 
 - `src/pages/index.astro`：首页编排与界面展示。保留 `#download`、`#features`，供现有分享承接页面链接。
 - `src/data/site.ts`：品牌入口、功能场景、九篇使用指南和更新记录。文章通过 `src/pages/guides/[slug].astro` 生成。
-- `src/pages/start/index.astro`：系统要求、App Store 下载/二维码、微信小程序入口与 Android 测试状态。
+- `src/pages/start/index.astro`：系统要求、App Store 下载/二维码、微信小程序入口与 Android 测试版下载。
 - `src/pages/features/index.astro`：功能对照、平台支持标签和界面展示。支持范围修改时同步检查 `site.ts`。
 - `src/components/SiteHeader.astro`、`src/components/site/SiteFooter.astro`、`src/styles/site.css`：公共导航、页脚与样式。其余业务页面继续使用原有布局与实现。
 
@@ -28,9 +28,9 @@ Apple 官方 `https://itunes.apple.com/lookup?id=6785364401&country=cn`：
 
 ### Android
 
-安全同步后，本地及远端 `main` 均为 `2e6df0d80a1c20199e8dbdb6af8f5b5179134a08`，同 SHA 的 `v0.1.0-beta.18` 为测试版本，2026-11-02 发布。最低 Android 8.0，支持手机与平板设计。仓库私有，不对官网访客提供私有 GitHub APK 链接；本轮仅展示测试状态与界面，引导微信小程序。不宣称已上架 Google Play。
+安全同步后，本地及远端 `main` 均为 `2e6df0d80a1c20199e8dbdb6af8f5b5179134a08`，同 SHA 的 `v0.1.0-beta.18` 为测试版本，2026-11-02 发布。最低 Android 8.0，支持手机与平板设计。2026-12-27 起官网提供公开下载，统一使用固定链接 `https://astria.cxmeow.cc/download/android`，不使用 GitHub APK 链接。不宣称已上架 Google Play。
 
-Android 测试版尚不具备 Apple 最新的全部官方服务；萌新招待、陆行鸟礼物站和水晶冲突排行榜以 Apple 正式版为准。Android 支持邮箱与密码，不提供 Apple 登录。
+Android 测试版部分功能的开放时间与 Apple 正式版不同，页面不逐项承诺。Android 支持邮箱与密码，不提供 Apple 登录。
 
 ### 微信
 

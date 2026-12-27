@@ -2,7 +2,7 @@
 
 @font-face {
   font-family: "Starbook Noto Serif SC";
-  src: url("/fonts/starbook/noto-serif-sc-600.woff2?v=b6bc64c273dd") format("woff2");
+  src: url("/fonts/starbook/noto-serif-sc-600.woff2?v=31193f071df6") format("woff2");
   font-style: normal;
   font-weight: 600;
   font-display: swap;
@@ -10,7 +10,7 @@
 
 @font-face {
   font-family: "Starbook Noto Serif SC";
-  src: url("/fonts/starbook/noto-serif-sc-900.woff2?v=34e78d242e96") format("woff2");
+  src: url("/fonts/starbook/noto-serif-sc-900.woff2?v=64ff531e90d1") format("woff2");
   font-style: normal;
   font-weight: 900;
   font-display: swap;
@@ -34,7 +34,7 @@
 
 @font-face {
   font-family: "Starbook Long Cang";
-  src: url("/fonts/starbook/long-cang-400.woff2?v=a5c4ab50746b") format("woff2");
+  src: url("/fonts/starbook/long-cang-400.woff2?v=da0e96df8282") format("woff2");
   font-style: normal;
   font-weight: 400;
   font-display: swap;

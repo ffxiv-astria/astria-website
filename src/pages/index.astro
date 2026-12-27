@@ -307,7 +307,7 @@ const [firstHighlight, secondHighlight, lastHighlight] = latestAppleUpdate.highl
             <br />
             去冒险。
           </h2>
-          <p>两个入口，挑顺手的那个</p>
+          <p>三个入口，挑顺手的那个</p>
         </div>
         <div class="sb-download-options">
           <div class="sb-app-entry">
@@ -320,6 +320,15 @@ const [firstHighlight, secondHighlight, lastHighlight] = latestAppleUpdate.highl
                 height="50"
               />
             </a>
+          </div>
+          <div class="sb-app-entry sb-android-entry">
+            <span>天穹 App</span>
+            <strong>Android 测试版</strong>
+            <a class="sb-android-button" href={site.androidDownloadURL}>
+              下载安装包<span aria-hidden="true">↓</span>
+            </a>
+            <span class="sb-android-version" data-android-version hidden></span>
+            <a class="sb-android-help" href="/start/#android">安装说明</a>
           </div>
           <div class="sb-wechat-entry">
             <img
@@ -341,6 +350,8 @@ const [firstHighlight, secondHighlight, lastHighlight] = latestAppleUpdate.highl
   </main>
 </Layout>
 <script>
+  import "../scripts/android-release";
+
   const root = document.querySelector<HTMLElement>("[data-starbook]");
   if (root) {
     const checks = [

@@ -14,7 +14,7 @@
   - 只写已正式分发且开放的能力；不虚构版本、日期、下载量、评价。
   - App Store 只用官方黑色徽章 `public/brand/download-on-the-app-store-zh-cn.svg`，高 50px、四周留白 12.5px，不改色不变形。
   - 小程序码 `public/brand/wechat-miniapp-code.jpg` 原样使用，不裁不重绘。
-  - 首页不放玩家挑战、年度回顾、TestFlight、Android 下载链接。
+  - 首页不放玩家挑战、年度回顾、TestFlight。（原稿也不放 Android 下载链接，2026-12-27 公开下载后已加入下载卡。）
 - **核实两项后再上**：幻巧拼图、宏方案库在 Apple 1.1.0 正式版里是否已开放。查不实就从首页拿掉（宏方案库只出现在便签里，幻巧拼图是「夹着的几页」里的一张照片，拿掉后换成别的已确认功能或只留两张）。
 - **字体不能运行时加载 Google Fonts**（国内访问不到）。用到三款开源字体（均为 SIL OFL）：
   - 思源宋体 Noto Serif SC 600 / 900：标题；

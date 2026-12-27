@@ -2,6 +2,8 @@ export const site = {
   name: "Astria天穹",
   origin: "https://astria.cxmeow.top",
   appStoreURL: "https://apps.apple.com/app/id6785364401",
+  /** 固定链接，始终跳转到最新安装包；版本信息在它下面的 latest.json。 */
+  androidDownloadURL: "https://astria.cxmeow.cc/download/android",
   miniappName: "FF14检索工具",
   supportEmail: "chenxmeow@icloud.com",
 };
@@ -107,7 +109,7 @@ export const guides = [
       {
         title: "先选一个适合自己的入口",
         paragraphs: [
-          "iPhone 和 iPad 用户可从 App Store 下载天穹。想在微信里随手查询，可以搜索小程序「FF14检索工具」。两端的页面与功能会有差异，功能介绍页会标注适用端。",
+          "iPhone 和 iPad 用户可从 App Store 下载天穹，Android 用户可在「开始使用」页下载测试版。想在微信里随手查询，可以搜索小程序「FF14检索工具」。各端的页面与功能会有差异，功能介绍页会标注适用端。",
         ],
       },
       {

@@ -40,7 +40,7 @@ Node.js 要求：
 | 路由 | 用途 |
 | --- | --- |
 | `/` | 官网首页，保留 `#download` 与 `#features` 兼容锚点 |
-| `/start/` | App Store、官方微信小程序码、搜索步骤与 Android 测试状态 |
+| `/start/` | App Store、Android 测试版下载、官方微信小程序码与搜索步骤 |
 | `/features/` | 按场景整理的功能介绍、真实界面与各端支持说明 |
 | `/features/<slug>/` | 六个具体功能专题与使用说明 |
 | `/guides/` | 使用指南索引，支持本地搜索与分类 |
